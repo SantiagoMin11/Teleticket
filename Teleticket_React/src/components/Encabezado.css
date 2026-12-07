@@ -1,0 +1,154 @@
+.encabezado {
+  position: relative;
+  z-index: 5;
+  background: #ffffff;
+  border-bottom: 1px solid #e9e9ef;
+}
+
+.barra-navegacion {
+  display: flex;
+  align-items: center;
+  gap: 42px;
+  width: min(1180px, calc(100% - 48px));
+  height: 68px;
+  margin: 0 auto;
+}
+
+.logo-teleticket {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  color: #e50046;
+  font-size: 28px;
+  font-weight: 900;
+  letter-spacing: -1.8px;
+  text-decoration: none;
+}
+
+.logo-teleticket span {
+  color: #242434;
+}
+
+.menu-navegacion {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  flex: 1;
+}
+
+.menu-navegacion a,
+.menu-navegacion button,
+.acciones-navegacion span {
+  color: #414151;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.menu-navegacion button {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.menu-navegacion a:hover,
+.menu-navegacion button:hover {
+  color: #e50046;
+}
+
+.acciones-navegacion {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.acciones-navegacion button {
+  padding: 10px 17px;
+  border: 1px solid #e50046;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #e50046;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.acciones-navegacion .boton-mis-entradas {
+  border-color: transparent;
+  color: #414151;
+}
+
+.acciones-navegacion .boton-mis-entradas:hover {
+  background: #f5f5f8;
+}
+
+.acciones-navegacion button:hover {
+  background: #fff2f6;
+}
+
+.barra-progreso {
+  display: flex;
+  justify-content: space-between;
+  width: min(820px, calc(100% - 48px));
+  margin: 0 auto;
+  padding: 15px 0;
+}
+
+.progreso-paso {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #9999a4;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.progreso-paso b {
+  display: grid;
+  width: 25px;
+  height: 25px;
+  place-items: center;
+  border-radius: 50%;
+  background: #eeeeF2;
+  color: #777784;
+}
+
+.progreso-paso.activo {
+  color: #292939;
+}
+
+.progreso-paso.activo b,
+.progreso-paso.completado b {
+  background: #e50046;
+  color: #ffffff;
+}
+
+.progreso-paso.completado {
+  color: #e50046;
+}
+
+@media (max-width: 650px) {
+  .barra-navegacion {
+    width: calc(100% - 28px);
+    gap: 12px;
+  }
+
+  .menu-navegacion,
+  .acciones-navegacion span {
+    display: none;
+  }
+
+  .acciones-navegacion {
+    margin-left: auto;
+  }
+
+  .barra-progreso {
+    width: calc(100% - 20px);
+  }
+
+  .progreso-paso {
+    gap: 4px;
+    font-size: 9px;
+  }
+}

@@ -1,0 +1,479 @@
+.pagina-evento {
+  padding-top: 22px;
+  padding-bottom: 55px;
+}
+
+.enlace-volver {
+  display: inline-block;
+  margin-bottom: 15px;
+  color: #e50046;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.evento-resumen {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 17px;
+}
+
+.evento-imagen {
+  display: flex;
+  width: 190px;
+  min-height: 125px;
+  flex-shrink: 0;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 15px;
+  border-radius: 7px;
+  background-position: center;
+  background-size: cover;
+  color: #ffffff;
+}
+
+.evento-imagen span {
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.evento-imagen strong {
+  font-size: 19px;
+  line-height: 1.1;
+}
+
+.evento-resumen-texto h1 {
+  margin: 6px 0 12px;
+  font-size: 23px;
+}
+
+.evento-resumen-texto p {
+  margin: 6px 0;
+  color: #777785;
+  font-size: 11px;
+}
+
+.evento-resumen-texto .estado-venta {
+  color: #16865a;
+  font-weight: 700;
+}
+
+.evento-descripcion {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 25px;
+  padding: 24px 4px;
+}
+
+.evento-descripcion h2 {
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+
+.evento-descripcion p {
+  max-width: 700px;
+  color: #777785;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.dato-recinto {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  padding-left: 22px;
+  border-left: 1px solid #e5e5eb;
+}
+
+.dato-recinto span {
+  color: #e50046;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.dato-recinto strong {
+  font-size: 13px;
+}
+
+.dato-recinto small {
+  color: #888895;
+  font-size: 10px;
+}
+
+.panel-compra-zona {
+  padding: 22px;
+}
+
+.titulo-panel-evento {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #eeeeF2;
+}
+
+.titulo-panel-evento h2 {
+  margin: 5px 0;
+  font-size: 18px;
+}
+
+.titulo-panel-evento p {
+  color: #888895;
+  font-size: 10px;
+}
+
+.contenido-compra-zona {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 30px;
+  padding-top: 20px;
+}
+
+.mapa-zonas-contenedor h3,
+.opciones-compra h3 {
+  margin-bottom: 13px;
+  font-size: 12px;
+}
+
+.mapa-zonas {
+  position: relative;
+  display: flex;
+  min-height: 260px;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #f4f4f7;
+}
+
+.zona-mapa {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  border: 3px solid #ffffff;
+  color: #39364b;
+  font-size: 9px;
+  font-weight: 900;
+  transition: filter 0.2s, outline 0.2s;
+}
+
+.zona-mapa:hover {
+  filter: brightness(1.05);
+}
+
+.zona-mapa.zona-activa {
+  z-index: 2;
+  outline: 3px solid #e50046;
+  outline-offset: 2px;
+}
+
+.zona-general {
+  width: 84%;
+  height: 76%;
+  border-radius: 45%;
+  background: #cbd0dc;
+}
+
+.zona-platino {
+  width: 62%;
+  height: 55%;
+  border-radius: 42%;
+  background: #b88de5;
+}
+
+.zona-premium {
+  width: 38%;
+  height: 30%;
+  border-radius: 30%;
+  background: #f4b5c7;
+}
+
+.zona-premium span {
+  padding: 6px 10px;
+  border-radius: 3px;
+  background: #28283a;
+  color: #ffffff;
+  font-size: 8px;
+}
+
+.mapa-festival {
+  background: linear-gradient(135deg, #f4eee5, #e4e8e3);
+}
+
+.mapa-festival .zona-general {
+  width: 90%;
+  height: 72%;
+  border-radius: 10px 10px 40% 40%;
+}
+
+.mapa-festival .zona-platino {
+  width: 67%;
+  height: 48%;
+  border-radius: 8px 8px 35% 35%;
+}
+
+.mapa-festival .zona-premium {
+  width: 43%;
+  height: 27%;
+  border-radius: 5px 5px 20px 20px;
+}
+
+.barra-festival,
+.escenario-arena {
+  position: absolute;
+  top: 10px;
+  z-index: 3;
+  padding: 6px 20px;
+  border-radius: 3px;
+  background: #28283a;
+  color: #ffffff;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.mapa-arena {
+  background: radial-gradient(ellipse, #f1e8f6, #e4ddec 70%);
+}
+
+.mapa-arena .zona-general {
+  width: 90%;
+  height: 70%;
+  border-radius: 50%;
+}
+
+.mapa-arena .zona-platino {
+  width: 66%;
+  height: 53%;
+  border-radius: 50%;
+}
+
+.mapa-arena .zona-premium {
+  width: 38%;
+  height: 35%;
+  border-radius: 50%;
+}
+
+.escenario-arena {
+  top: 16px;
+  background: #41225c;
+}
+
+.mapa-teatro {
+  background: #f5eee7;
+}
+
+.mapa-teatro .zona-general {
+  width: 88%;
+  height: 78%;
+  border-radius: 8px;
+}
+
+.mapa-teatro .zona-platino {
+  width: 68%;
+  height: 58%;
+  border-radius: 6px;
+}
+
+.mapa-teatro .zona-premium {
+  width: 43%;
+  height: 36%;
+  border-radius: 5px;
+}
+
+.pasillo-teatro {
+  position: absolute;
+  z-index: 3;
+  width: 9px;
+  height: 75%;
+  background: rgba(255, 255, 255, 0.75);
+  color: transparent;
+}
+
+.leyenda-zonas {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  margin-top: 12px;
+}
+
+.leyenda-zonas span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #777785;
+  font-size: 9px;
+}
+
+.leyenda-zonas i,
+.opcion-zona > i {
+  width: 10px;
+  height: 10px;
+  flex-shrink: 0;
+  border-radius: 2px;
+}
+
+.lista-zonas {
+  display: grid;
+  gap: 8px;
+}
+
+.opcion-zona {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  gap: 10px;
+  padding: 11px;
+  border: 1px solid #e6e6ec;
+  border-radius: 6px;
+  background: #ffffff;
+  text-align: left;
+}
+
+.opcion-zona.seleccionada {
+  border-color: #e50046;
+  background: #fff7fa;
+}
+
+.opcion-zona span {
+  display: grid;
+  flex: 1;
+  gap: 3px;
+}
+
+.opcion-zona strong,
+.opcion-zona b {
+  color: #303040;
+  font-size: 11px;
+}
+
+.opcion-zona small {
+  color: #9999a4;
+  font-size: 9px;
+}
+
+.selector-cantidad {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 20px 0 14px;
+}
+
+.selector-cantidad > div:first-child {
+  display: grid;
+  gap: 4px;
+}
+
+.selector-cantidad strong {
+  font-size: 11px;
+}
+
+.selector-cantidad small {
+  color: #9999a4;
+  font-size: 9px;
+}
+
+.control-cantidad {
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  border: 1px solid #dedee5;
+  border-radius: 5px;
+}
+
+.control-cantidad button {
+  width: 31px;
+  height: 30px;
+  border: 0;
+  background: #f6f6f8;
+  font-size: 17px;
+}
+
+.control-cantidad button:disabled {
+  opacity: 0.35;
+}
+
+.control-cantidad b {
+  min-width: 30px;
+  text-align: center;
+  font-size: 12px;
+}
+
+.subtotal-compra {
+  display: flex;
+  justify-content: space-between;
+  padding: 13px 0;
+  border-top: 1px solid #eeeeF2;
+  color: #777785;
+  font-size: 11px;
+}
+
+.subtotal-compra strong {
+  color: #252536;
+  font-size: 15px;
+}
+
+.boton-continuar {
+  width: 100%;
+}
+
+.nota-compra {
+  display: block;
+  margin-top: 10px;
+  color: #9999a4;
+  font-size: 9px;
+  text-align: center;
+}
+
+@media (max-width: 760px) {
+  .evento-resumen {
+    align-items: flex-start;
+  }
+
+  .evento-imagen {
+    width: 125px;
+    min-height: 110px;
+  }
+
+  .evento-descripcion,
+  .contenido-compra-zona {
+    grid-template-columns: 1fr;
+  }
+
+  .dato-recinto {
+    padding: 12px 0 0;
+    border-top: 1px solid #e5e5eb;
+    border-left: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .evento-resumen {
+    flex-direction: column;
+  }
+
+  .evento-imagen {
+    width: 100%;
+  }
+
+  .panel-compra-zona {
+    padding: 14px;
+  }
+}
+
+.enlace-volver {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #555568;
+  font: inherit;
+  cursor: pointer;
+}
+
+.enlace-volver:hover {
+  color: #e50046;
+}

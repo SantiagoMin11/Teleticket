@@ -1,0 +1,504 @@
+.pagina-asientos {
+  padding-top: 30px;
+  padding-bottom: 60px;
+}
+
+.panel-mapa-asientos {
+  padding: 24px;
+}
+
+.resumen-asientos {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 22px;
+}
+
+.resumen-asientos small {
+  color: #9999a4;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.resumen-asientos h2 {
+  margin-top: 5px;
+  font-size: 17px;
+}
+
+.resumen-asientos > strong {
+  color: #e50046;
+  font-size: 11px;
+}
+
+.asiento {
+  display: inline-grid;
+  width: 23px;
+  height: 21px;
+  place-items: center;
+  border: 1px solid #bfc2cd;
+  border-radius: 5px 5px 3px 3px;
+  background: #ffffff;
+  color: #646474;
+  font-size: 8px;
+  transition: background 0.15s;
+}
+
+.asiento.disponible:hover {
+  border-color: #e50046;
+  background: #fff0f5;
+}
+
+.asiento.seleccionado {
+  border-color: #e50046;
+  background: #e50046;
+  color: #ffffff;
+}
+
+.asiento.ocupado,
+.asiento.bloqueado-zona {
+  border-color: #d8d9df;
+  background: #d8d9df;
+  color: #a1a2aa;
+  cursor: not-allowed;
+}
+
+.asiento.bloqueado-zona {
+  opacity: 0.38;
+}
+
+.plano-estadio,
+.plano-festival,
+.plano-arena,
+.plano-teatro {
+  position: relative;
+  display: flex;
+  min-height: 390px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  overflow: hidden;
+  padding: 22px 15px;
+  border-radius: 9px;
+  background: #f7f7fa;
+}
+
+.escenario-estadio {
+  width: 44%;
+  padding: 11px;
+  border-radius: 50% 50% 5px 5px;
+  background: #29293a;
+  color: #ffffff;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-align: center;
+}
+
+.campo-estadio {
+  display: flex;
+  width: 74%;
+  min-height: 82px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 10px 0;
+  border: 2px solid #a9c9b4;
+  border-radius: 7px;
+  background: #dcefe2;
+  color: #4e8060;
+  font-size: 8px;
+  font-weight: 800;
+}
+
+.campo-asientos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px;
+  max-width: 280px;
+  margin-top: 7px;
+}
+
+.campo-asientos .asiento {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.tribunas-estadio {
+  display: grid;
+  gap: 5px;
+  width: min(580px, 95%);
+}
+
+.fila-estadio {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+.fila-estadio b,
+.fila-butacas b {
+  width: 13px;
+  color: #888895;
+  font-size: 9px;
+  text-align: center;
+}
+
+.fila-estadio-0,
+.fila-estadio-7 {
+  transform: scaleX(0.82);
+}
+
+.fila-estadio-1,
+.fila-estadio-6 {
+  transform: scaleX(0.92);
+}
+
+.tarima-festival {
+  width: 48%;
+  padding: 13px;
+  border-radius: 0 0 20px 20px;
+  background: #29293a;
+  color: #ffffff;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+.zonas-festival {
+  display: grid;
+  width: 90%;
+  grid-template-columns: 0.8fr 1fr 1.2fr;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.bloque-festival {
+  display: flex;
+  min-height: 230px;
+  flex-direction: column;
+  align-items: center;
+  padding: 12px 7px;
+  border: 2px solid #ffffff;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.bloque-festival strong,
+.sector-arena strong {
+  margin-bottom: 13px;
+  font-size: 9px;
+}
+
+.premium-festival {
+  background: #f7dce5;
+  color: #8d3450;
+}
+
+.platino-festival {
+  background: #e8ddf6;
+  color: #63428b;
+}
+
+.general-festival {
+  background: #e3e6ed;
+  color: #555d70;
+}
+
+.grupo-asientos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 5px;
+}
+
+.plano-arena {
+  background: radial-gradient(circle at center, #f0e9f6, #e6e0ef 72%);
+}
+
+.escenario-arena-asientos {
+  width: 42%;
+  padding: 14px;
+  border-radius: 50%;
+  background: #43265d;
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 800;
+  text-align: center;
+}
+
+.pista-arena {
+  display: flex;
+  width: 48%;
+  min-height: 130px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 12px 0;
+  border: 2px dashed #bda6d4;
+  border-radius: 48%;
+  color: #72558c;
+  font-size: 8px;
+  font-weight: 800;
+}
+
+.pista-puntos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 5px;
+  max-width: 140px;
+  margin-top: 8px;
+}
+
+.pista-puntos .asiento {
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+}
+
+.sectores-arena {
+  display: flex;
+  width: 90%;
+  justify-content: space-around;
+  gap: 12px;
+}
+
+.sector-arena {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  padding: 12px 5px;
+  border-radius: 30px 30px 8px 8px;
+  background: #d9cbe9;
+  color: #59436e;
+  text-align: center;
+}
+
+.sector-arena > div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px;
+}
+
+.plano-teatro {
+  background: #f5eee7;
+}
+
+.escenario-teatro {
+  width: 38%;
+  padding: 15px;
+  border-radius: 0 0 50% 50%;
+  background: #573c3c;
+  color: #ffffff;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-align: center;
+}
+
+.butacas-teatro {
+  display: grid;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.fila-butacas {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.fila-butacas .asiento {
+  width: 22px;
+  height: 23px;
+  border-radius: 7px 7px 3px 3px;
+}
+
+.pasillo-teatro-asientos {
+  position: absolute;
+  top: 150px;
+  bottom: 20px;
+  left: 50%;
+  width: 12px;
+  background: rgba(255, 255, 255, 0.65);
+  color: transparent;
+  pointer-events: none;
+}
+
+.leyenda-asientos {
+  display: flex;
+  justify-content: center;
+  gap: 22px;
+  margin: 20px 0 8px;
+}
+
+.leyenda-asientos span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #777785;
+  font-size: 10px;
+}
+
+.leyenda-asientos i {
+  width: 11px;
+  height: 11px;
+  border-radius: 3px;
+}
+
+.leyenda-disponible {
+  border: 1px solid #bfc2cd;
+  background: #ffffff;
+}
+
+.leyenda-seleccionado {
+  background: #e50046;
+}
+
+.leyenda-ocupado {
+  background: #d8d9df;
+}
+
+.mensaje-asientos {
+  margin-top: 15px;
+  color: #e50046;
+  font-size: 11px;
+  text-align: center;
+}
+
+.acciones-asientos {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.boton-principal:disabled {
+  background: #bdbdc5;
+  cursor: not-allowed;
+}
+
+@media (max-width: 700px) {
+  .panel-mapa-asientos {
+    padding: 14px 8px;
+  }
+
+  .plano-estadio,
+  .plano-festival,
+  .plano-arena,
+  .plano-teatro {
+    min-height: 320px;
+    padding: 15px 5px;
+  }
+
+  .asiento {
+    width: 17px;
+    height: 18px;
+    font-size: 7px;
+  }
+
+  .fila-estadio,
+  .fila-butacas {
+    gap: 3px;
+  }
+
+  .zonas-festival {
+    width: 98%;
+    gap: 4px;
+  }
+
+  .grupo-asientos {
+    gap: 3px;
+  }
+
+  .acciones-asientos .boton-principal,
+  .acciones-asientos .boton-secundario {
+    padding: 11px 8px;
+    font-size: 10px;
+  }
+}
+
+.plano-karol {
+  width: min(720px, 100%);
+  margin: 26px auto;
+  padding: 20px;
+  border-radius: 16px;
+  background: #f7f7fb;
+}
+
+.escenario-karol {
+  width: 62%;
+  margin: 0 auto 24px;
+  padding: 13px;
+  border-radius: 0 0 45px 45px;
+  background: #25253a;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-align: center;
+}
+
+.zona-karol-elegida {
+  padding: 18px 12px;
+  border: 2px solid;
+  border-radius: 14px;
+  background: #ffffff;
+  text-align: center;
+}
+
+.zona-karol-elegida > strong {
+  font-size: 15px;
+  letter-spacing: 1.5px;
+}
+
+.zona-karol-elegida > p {
+  margin: 5px 0 18px;
+  color: #777784;
+  font-size: 12px;
+}
+
+.fila-karol {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  margin: 10px 0;
+}
+
+.fila-karol > span {
+  width: 20px;
+  color: #777784;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.nota-zona-karol {
+  display: block;
+  margin-top: 14px;
+  color: #666677;
+  font-size: 11px;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .plano-karol {
+    padding: 10px 5px;
+    overflow-x: auto;
+  }
+
+  .fila-karol {
+    min-width: 390px;
+    gap: 4px;
+  }
+}
+
+.aviso-reserva{display:flex;flex-direction:column;gap:4px;padding:12px 16px;margin:12px 0;border:1px solid #f2b7c7;border-radius:10px;background:#fff4f7;color:#9d123b}.aviso-reserva strong{font-size:18px}.aviso-reserva span{font-size:12px;color:#754254}
